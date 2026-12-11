@@ -88,6 +88,7 @@
     "publint": "^0.3.25",
     "svelte": "catalog:",
     "svelte-check": "catalog:",
+    "svelte2tsx": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:"
   },

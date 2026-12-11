@@ -1,5 +1,6 @@
 .DS_Store
 .cache
+.limina
 .npm
 node_modules
 examples/build

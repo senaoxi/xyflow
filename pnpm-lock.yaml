@@ -227,6 +227,9 @@ catalogs:
     svelte-check:
       specifier: ^4.7.8
       version: 4.7.8
+    svelte2tsx:
+      specifier: ^0.7.61
+      version: 0.7.62
     tsdown:
       specifier: ^0.23.7
       version: 0.23.7
@@ -256,6 +259,9 @@ importers:
       concurrently:
         specifier: ^10.0.7
         version: 10.0.7
+      limina:
+        specifier: link:../limina/packages/limina/dist
+        version: link:../limina/packages/limina/dist
       rimraf:
         specifier: ^6.1.4
         version: 6.1.4
@@ -576,6 +582,9 @@ importers:
       svelte-check:
         specifier: 'catalog:'
         version: 4.7.8(picomatch@4.0.7)(svelte@5.57.3(@typescript-eslint/types@8.64.0))(typescript@6.0.3)
+      svelte2tsx:
+        specifier: 'catalog:'
+        version: 0.7.62(svelte@5.57.3(@typescript-eslint/types@8.64.0))(typescript@6.0.3)
       typescript:
         specifier: 'catalog:'
         version: 6.0.3
@@ -609,6 +618,9 @@ importers:
       d3-selection:
         specifier: ^3.0.0
         version: 3.0.0
+      d3-transition:
+        specifier: ^3.0.1
+        version: 3.0.1(d3-selection@3.0.0)
       d3-zoom:
         specifier: ^3.0.0
         version: 3.0.0
@@ -3557,6 +3569,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -4769,6 +4782,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -6148,12 +6162,6 @@ packages:
       svelte:
         optional: true
 
-  svelte2tsx@0.7.55:
-    resolution: {integrity: sha512-JWzgeM3lqySRNfqcsesvVEh8LhTWBxQJ9RMjzJ+VepdmXtVnNd0SbtGctG6+/fbHq0N6mhwSd823gszw9JHeGQ==}
-    peerDependencies:
-      svelte: ^3.55 || ^4.0.0-next.0 || ^4.0 || ^5.0.0-next.0
-      typescript: ^4.9.4 || ^5.0.0 || ^6.0.0
-
   svelte2tsx@0.7.62:
     resolution: {integrity: sha512-ZXfsmL0jzAs01ho0w5z5LSIC2WgSdpTF0QCwaXLq7oHgho4P9fTgHlLp1pKAx6/xtVYRSW5nGH5ZRpEHZCqliA==}
     peerDependencies:
@@ -7159,7 +7167,7 @@ snapshots:
       '@sveltejs/vite-plugin-svelte': 6.2.4(supports-color@10.2.2)(svelte@5.57.3(@typescript-eslint/types@8.64.0))(vite@7.3.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.0)(yaml@2.9.0))
       astro: 6.3.7(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(rollup@4.52.5)(supports-color@10.2.2)(terser@5.31.0)(yaml@2.9.0)
       svelte: 5.57.3(@typescript-eslint/types@8.64.0)
-      svelte2tsx: 0.7.55(svelte@5.57.3(@typescript-eslint/types@8.64.0))(typescript@6.0.3)
+      svelte2tsx: 0.7.62(svelte@5.57.3(@typescript-eslint/types@8.64.0))(typescript@6.0.3)
       typescript: 6.0.3
       vite: 7.3.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.0)(yaml@2.9.0)
       vitefu: 1.1.3(vite@7.3.3(@types/node@20.19.43)(jiti@2.7.0)(lightningcss@1.33.0)(terser@5.31.0)(yaml@2.9.0))
@@ -13164,13 +13172,6 @@ snapshots:
       postcss-selector-parser: 7.1.0
     optionalDependencies:
       svelte: 5.57.3(@typescript-eslint/types@8.64.0)
-
-  svelte2tsx@0.7.55(svelte@5.57.3(@typescript-eslint/types@8.64.0))(typescript@6.0.3):
-    dependencies:
-      dedent-js: 1.0.1
-      scule: 1.3.0
-      svelte: 5.57.3(@typescript-eslint/types@8.64.0)
-      typescript: 6.0.3
 
   svelte2tsx@0.7.62(svelte@5.57.3(@typescript-eslint/types@8.64.0))(typescript@6.0.3):
     dependencies:
