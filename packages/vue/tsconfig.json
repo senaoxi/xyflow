@@ -4,9 +4,11 @@
     "target": "es2017",
     "jsx": "preserve",
     "lib": ["DOM", "ESNext"],
-    "baseUrl": ".",
     "module": "ESNext",
-    "moduleResolution": "node",
+    "moduleResolution": "bundler",
+    "paths": {
+      "src/*": ["./src/*"]
+    },
     "resolveJsonModule": true,
     "types": [],
     "strict": true,
@@ -22,11 +24,6 @@
   "vueCompilerOptions": {
     "strictTemplates": true
   },
-  "references": [
-    {
-      "path": "./tsconfig.node.json"
-    }
-  ],
   "include": ["./src"],
   "exclude": ["node_modules", "dist"]
 }

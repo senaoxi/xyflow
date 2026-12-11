@@ -33,7 +33,8 @@
     "limina": "link:../limina/packages/limina/dist",
     "rimraf": "^6.1.4",
     "turbo": "^2.11.11",
-    "typescript": "catalog:"
+    "typescript": "catalog:",
+    "vue-tsc": "^3.3.14"
   },
   "packageManager": "pnpm@12.21.0"
 }

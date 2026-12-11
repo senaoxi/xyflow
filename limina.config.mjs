@@ -12,12 +12,6 @@ export default defineConfig({
         },
         {
           kind: 'workspace-package',
-          include: ['packages/vue'],
-          reason:
-            '@xyflow/vue pins vue-tsc 3.3.x which is outside Limina current vue-tsc compatibility range.',
-        },
-        {
-          kind: 'workspace-package',
           include: ['tests/*'],
           reason:
             'Playwright e2e harness is outside xyflow upstream package typechecking.',
@@ -40,8 +34,14 @@ export default defineConfig({
         '...',
         'packages/svelte/src/**/*.svelte',
         'packages/svelte/vite.config.js',
+        'packages/vue/src/**/*.vue',
       ],
-      exclude: ['...', '**/.svelte-kit/**'],
+      exclude: [
+        '...',
+        '**/.svelte-kit/**',
+        'packages/vue/eslint.config.ts',
+        'packages/vue/tsdown.config.mts',
+      ],
     },
   },
 });
